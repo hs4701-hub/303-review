@@ -1499,6 +1499,54 @@ const LESSONS = [
       { text: '中層有許多細樹枝，因為這裡大魚進不去，所以是小魚最安全的生活空間。', cat: 1 },
       { text: '只要拿著魚網到這裡抓魚，就可以好好享用了。', cat: 2 }
     ]
+  },
+  {
+    id: 'l10-pick',
+    type: 'pick',
+    title: '第 10 課多音字＆形近字',
+    groups: [
+      { kind: 'sound', chars: ['ㄋㄧˋ', 'ㄋㄧˊ'], items: [
+        { word: '拘泥', mark: 1, answer: 'ㄋㄧˋ' },
+        { word: '泥沙', mark: 0, answer: 'ㄋㄧˊ' }
+      ]},
+      { kind: 'shape', chars: ['抓', '孤', '狐'], items: [
+        { word: '□住', answer: '抓' },
+        { word: '□寂', answer: '孤' },
+        { word: '□疑', answer: '狐' }
+      ]},
+      { kind: 'shape', chars: ['蜜', '密'], items: [
+        { word: '花□', answer: '蜜' },
+        { word: '隱□', answer: '密' }
+      ]},
+      { kind: 'shape', chars: ['鴨', '鴉'], items: [
+        { word: '烤□', answer: '鴨' },
+        { word: '塗□', answer: '鴉' }
+      ]},
+      { kind: 'shape', chars: ['針', '計'], items: [
+        { word: '打□', answer: '針' },
+        { word: '□畫', answer: '計' }
+      ]},
+      { kind: 'shape', chars: ['狀', '壯'], items: [
+        { word: '□況', answer: '狀' },
+        { word: '高□', answer: '壯' }
+      ]}
+    ]
+  },
+  {
+    id: 'l10-idiom',
+    title: '第 10 課成語（生字延伸）',
+    categories: [
+      { name: '狐假虎威', hint: '例句：他狐假虎威的行為，使得每個人都瞧不起他。' },
+      { name: '難兄難弟', hint: '例句：他們一起努力克服困難，真是一對難兄難弟。' },
+      { name: '前功盡棄', hint: '例句：做事要有耐心，才不會因為半途放棄而前功盡棄。' },
+      { name: '千方百計', hint: '例句：為了避免缺水，政府用盡千方百計，推廣節水方案。' }
+    ],
+    sentences: [
+      { text: '比喻憑靠有權者的威勢恐嚇他人、作威作福。', cat: 0 },
+      { text: '形容同處困境、共同患難的朋友。', cat: 1 },
+      { text: '指以前辛苦獲得的成果，全部廢棄。', cat: 2 },
+      { text: '費盡心機，想盡一切辦法、計謀。', cat: 3 }
+    ]
   }
 ];
 
@@ -1516,6 +1564,9 @@ const CAT_COLORS = [
    - ARCHIVE：已考過（網站最下方，收合）。每次月考後，把考過的課整顆搬進去。
    ============================================================ */
 const UNITS = [
+  { key: 'u10', title: '第 10 課', parts: [
+    { id: 'l10-pick', label: '多音字＆形近字' },
+    { id: 'l10-idiom', label: '成語（生字延伸）' } ] },
   { key: 'u9', title: '第 9 課', parts: [
     { id: 'l9-pick', label: '多音字＆形近字' },
     { id: 'l9-idiom', label: '成語（生字延伸）' },
