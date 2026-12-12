@@ -1547,6 +1547,97 @@ const LESSONS = [
       { text: '指以前辛苦獲得的成果，全部廢棄。', cat: 2 },
       { text: '費盡心機，想盡一切辦法、計謀。', cat: 3 }
     ]
+  },
+  {
+    id: 'l11-pick',
+    type: 'pick',
+    title: '第 11 課多音字＆形近字',
+    groups: [
+      { kind: 'sound', chars: ['ㄑㄩ', 'ㄑㄩˇ'], items: [
+        { word: '曲折', mark: 0, answer: 'ㄑㄩ' },
+        { word: '曲調', mark: 0, answer: 'ㄑㄩˇ' }
+      ]},
+      { kind: 'sound', chars: ['ㄗㄨㄢˋ', 'ㄗㄨㄢ'], items: [
+        { word: '水鑽', mark: 1, answer: 'ㄗㄨㄢˋ' },
+        { word: '鑽研', mark: 0, answer: 'ㄗㄨㄢ' }
+      ]},
+      { kind: 'sound', chars: ['ㄔㄥˊ', 'ㄕㄥˋ'], items: [
+        { word: '盛放', mark: 0, answer: 'ㄔㄥˊ' },
+        { word: '興盛', mark: 1, answer: 'ㄕㄥˋ' }
+      ]},
+      { kind: 'shape', chars: ['說', '悅'], items: [
+        { word: '傳□', answer: '說' },
+        { word: '□耳', answer: '悅' }
+      ]},
+      { kind: 'shape', chars: ['紡', '仿', '防', '訪'], items: [
+        { word: '□織', answer: '紡' },
+        { word: '□冒', answer: '仿' },
+        { word: '□止', answer: '防' },
+        { word: '□問', answer: '訪' }
+      ]},
+      { kind: 'shape', chars: ['兔', '免'], items: [
+        { word: '□子', answer: '兔' },
+        { word: '減□', answer: '免' }
+      ]},
+      { kind: 'shape', chars: ['慢', '漫'], items: [
+        { word: '□跑', answer: '慢' },
+        { word: '□長', answer: '漫' }
+      ]},
+      { kind: 'shape', chars: ['扮', '盼'], items: [
+        { word: '假□', answer: '扮' },
+        { word: '期□', answer: '盼' }
+      ]},
+      { kind: 'shape', chars: ['估', '枯'], items: [
+        { word: '□算', answer: '估' },
+        { word: '□萎', answer: '枯' }
+      ]},
+      { kind: 'shape', chars: ['讚', '鑽'], items: [
+        { word: '□美', answer: '讚' },
+        { word: '□洞', answer: '鑽' }
+      ]},
+      { kind: 'shape', chars: ['語', '悟'], items: [
+        { word: '言□', answer: '語' },
+        { word: '領□', answer: '悟' }
+      ]},
+      { kind: 'shape', chars: ['折', '拆'], items: [
+        { word: '波□', answer: '折' },
+        { word: '□遷', answer: '拆' }
+      ]}
+    ]
+  },
+  {
+    id: 'l11-idiom',
+    title: '第 11 課成語（生字延伸）',
+    categories: [
+      { name: '心悅誠服', hint: '例句：如果希望別人對你心悅誠服，就必須注意你的說話與表達方式是否正確。' },
+      { name: '漫不經心', hint: '例句：他改掉漫不經心的習慣，做事變得更認真細心。' },
+      { name: '左顧右盼', hint: '例句：他上課時非常專心，從來不會左顧右盼。' },
+      { name: '執迷不悟', hint: '例句：他只用自己的方式做事，從不聽別人的勸告，真是執迷不悟。' }
+    ],
+    sentences: [
+      { text: '誠心誠意的歸服。', cat: 0 },
+      { text: '隨隨便便，不加留意的意思。', cat: 1 },
+      { text: '指左看右看，四處觀察；或顧慮太多，猶豫不決的樣子。', cat: 2 },
+      { text: '堅持錯誤的觀念而不醒悟。', cat: 3 }
+    ]
+  },
+  {
+    id: 'l11-rhetoric',
+    title: '第 11 課修辭＆複句',
+    categories: [
+      { name: '轉化（擬人）', hint: '' },
+      { name: '排比', hint: '' },
+      { name: '類疊', hint: '' },
+      { name: '並列複句', hint: '' },
+      { name: '目的複句', hint: '' }
+    ],
+    sentences: [
+      { text: '春天隨著孩子們的笑聲，又回到花園裡來了。', cat: 0 },
+      { text: '他們走過的地方，草綠了！跑過的地方，花開了！跳過的地方，小鳥飛來了！', cat: 1 },
+      { text: '第二年春天，花園裡還是冷冷清清。', cat: 2 },
+      { text: '巨人天天盼著花園裡乾枯的樹枝，能趕快長出新芽，美麗的花兒也能快快綻放。', cat: 3 },
+      { text: '他築起了一道高高的牆，把花園圍起來，免得孩子們跑進來。', cat: 4 }
+    ]
   }
 ];
 
@@ -1564,6 +1655,10 @@ const CAT_COLORS = [
    - ARCHIVE：已考過（網站最下方，收合）。每次月考後，把考過的課整顆搬進去。
    ============================================================ */
 const UNITS = [
+  { key: 'u11', title: '第 11 課', parts: [
+    { id: 'l11-pick', label: '多音字＆形近字' },
+    { id: 'l11-idiom', label: '成語（生字延伸）' },
+    { id: 'l11-rhetoric', label: '修辭＆複句' } ] },
   { key: 'u10', title: '第 10 課', parts: [
     { id: 'l10-pick', label: '多音字＆形近字' },
     { id: 'l10-idiom', label: '成語（生字延伸）' } ] },
