@@ -1638,6 +1638,83 @@ const LESSONS = [
       { text: '巨人天天盼著花園裡乾枯的樹枝，能趕快長出新芽，美麗的花兒也能快快綻放。', cat: 3 },
       { text: '他築起了一道高高的牆，把花園圍起來，免得孩子們跑進來。', cat: 4 }
     ]
+  },
+  {
+    id: 'l12-pick',
+    type: 'pick',
+    title: '第 12 課多音字＆形近字',
+    groups: [
+      { kind: 'sound', chars: ['ㄍㄨㄢ', 'ㄍㄨㄢˋ'], items: [
+        { word: '怒髮衝冠', mark: 3, answer: 'ㄍㄨㄢ' },
+        { word: '勇冠三軍', mark: 1, answer: 'ㄍㄨㄢˋ' }
+      ]},
+      { kind: 'shape', chars: ['濃', '農'], items: [
+        { word: '□湯', answer: '濃' },
+        { word: '□田', answer: '農' }
+      ]},
+      { kind: 'shape', chars: ['墓', '募', '幕', '慕'], items: [
+        { word: '□園', answer: '墓' },
+        { word: '□捐', answer: '募' },
+        { word: '開□', answer: '幕' },
+        { word: '思□', answer: '慕' }
+      ]},
+      { kind: 'shape', chars: ['紡', '彷', '訪', '仿'], items: [
+        { word: '棉□', answer: '紡' },
+        { word: '□彿', answer: '彷' },
+        { word: '□談', answer: '訪' },
+        { word: '□照', answer: '仿' }
+      ]},
+      { kind: 'shape', chars: ['憂', '優'], items: [
+        { word: '□慮', answer: '憂' },
+        { word: '□點', answer: '優' }
+      ]},
+      { kind: 'shape', chars: ['戾', '捩', '淚'], items: [
+        { word: '暴□', answer: '戾' },
+        { word: '轉□點', answer: '捩' },
+        { word: '含□', answer: '淚' }
+      ]},
+      { kind: 'shape', chars: ['佼', '咬'], items: [
+        { word: '□佼', answer: '佼' },
+        { word: '□定', answer: '咬' }
+      ]},
+      { kind: 'shape', chars: ['輝', '揮'], items: [
+        { word: '金碧□煌', answer: '輝' },
+        { word: '□拍', answer: '揮' }
+      ]}
+    ]
+  },
+  {
+    id: 'l12-idiom',
+    title: '第 12 課成語（生字延伸）',
+    categories: [
+      { name: '養尊處優', hint: '例句：雖然生活養尊處優，他仍喜歡自己動手處理生活中的大小事。' },
+      { name: '咬牙切齒', hint: '例句：他沒有氣得咬牙切齒，而是想辦法解決問題。' },
+      { name: '易如反掌', hint: '例句：他每天練習計算，現在寫數學題已經易如反掌。' },
+      { name: '借題發揮', hint: '例句：他總是借題發揮，述說一些陳年舊帳。' }
+    ],
+    sentences: [
+      { text: '自處尊貴，生活優裕。', cat: 0 },
+      { text: '咬緊牙齒，表示非常悲痛憤恨。', cat: 1 },
+      { text: '像翻轉手掌一般的容易。比喻事情非常容易做到。', cat: 2 },
+      { text: '假借某事為藉口，表達自己真正的意思，或想做的事。', cat: 3 }
+    ]
+  },
+  {
+    id: 'l12-rhetoric',
+    title: '第 12 課修辭＆複句',
+    categories: [
+      { name: '類疊', hint: '' },
+      { name: '譬喻', hint: '' },
+      { name: '假設複句', hint: '' },
+      { name: '因果複句', hint: '' }
+    ],
+    sentences: [
+      { text: '牠看到大公雞頂著紅紅的雞冠，真是漂亮。', cat: 0 },
+      { text: '牠來到池塘邊，看見大白鵝在水裡游來游去，那麼的輕鬆優雅，那麼的自由自在。', cat: 0 },
+      { text: '全身溼答答的模仿貓，失落的站在岸邊，身上的水珠一顆顆滴下來，如同牠心裡的眼淚，一滴滴落下。', cat: [0, 1] },
+      { text: '那條長尾巴真漂亮，要是比賽，一定能得第一名！', cat: 2 },
+      { text: '牠總是羨慕別人，想要模仿別人，所以大家都叫牠「模仿貓」。', cat: 3 }
+    ]
   }
 ];
 
@@ -1655,6 +1732,10 @@ const CAT_COLORS = [
    - ARCHIVE：已考過（網站最下方，收合）。每次月考後，把考過的課整顆搬進去。
    ============================================================ */
 const UNITS = [
+  { key: 'u12', title: '第 12 課', parts: [
+    { id: 'l12-pick', label: '多音字＆形近字' },
+    { id: 'l12-idiom', label: '成語（生字延伸）' },
+    { id: 'l12-rhetoric', label: '修辭＆複句' } ] },
   { key: 'u11', title: '第 11 課', parts: [
     { id: 'l11-pick', label: '多音字＆形近字' },
     { id: 'l11-idiom', label: '成語（生字延伸）' },
